@@ -1,4 +1,3 @@
-# Research
 ## Explanation of Business Readiness Score Calculation
 The Business Readiness Score is calculated using a weighted average of accuracy and benchmark performance scores for each test in the dataset. Here’s how it is done:
 
