@@ -1,3 +1,4 @@
+# Lighthouse: An LLM Catalogue  
 A LLM catalogue built for HorizonX and Digital Future's Hackathon by Big Byte Theory.
 
 ## Live View
