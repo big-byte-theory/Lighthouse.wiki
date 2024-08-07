@@ -9,10 +9,10 @@ https://github.com/big-byte-theory/Lighthouse
 ## The Team
 ### Big Byte Theory
 
-**Amy Leung:** Software Engineer, Agile Project Management
-**Kemi Alake:** Data Analyst, Data Processing and Analysis
-**Josh Ashton:** Data Engineer, Data Integration and Management
-**Chris De Wardt:** Data Engineer, Data Infrastructure and Pattern Matching
+**Amy Leung:** Software Engineer, Agile Project Management  
+**Kemi Alake:** Data Analyst, Data Processing and Analysis  
+**Josh Ashton:** Data Engineer, Data Integration and Management  
+**Chris De Wardt:** Data Engineer, Data Infrastructure and Pattern Matching  
 
 ### Built with:
 * MongoDB
