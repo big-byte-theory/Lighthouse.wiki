@@ -1,5 +1,3 @@
-# Lighthouse: An LLM Catalogue
-
 ## Live View
 [https://lighthouse-29v4.onrender.com/](https://lighthouse-29v4.onrender.com/)
 
